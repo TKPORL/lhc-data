@@ -1,35 +1,35 @@
 {
-  "ts": 1797332398,
+  "ts": 1797398497,
   "macau": {
-    "issue": "26/348",
-    "time": "2026-12-14",
-    "special": "23",
+    "issue": "26/349",
+    "time": "2026-12-15",
+    "special": "48",
     "balls": [
-      43,
-      12,
-      15,
-      31,
-      17,
-      26
+      47,
+      49,
+      33,
+      18,
+      21,
+      31
     ],
     "source": "mac_lotobao",
-    "fetched": 1797332399
+    "fetched": 1797398498
   },
   "macau_is_cached": false,
   "hongkong": {
-    "issue": "26/131",
-    "time": "2026-12-12",
-    "special": "11",
+    "issue": "26/132",
+    "time": "2026-12-15",
+    "special": "13",
     "balls": [
-      4,
-      13,
-      18,
-      36,
-      39,
-      47
+      5,
+      12,
+      23,
+      26,
+      45,
+      46
     ],
     "source": "hk_on99",
-    "fetched": 1797332399
+    "fetched": 1797398500
   },
   "hongkong_is_cached": false
 }
