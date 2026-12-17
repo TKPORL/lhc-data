@@ -1,5 +1,5 @@
 {
-  "ts": 1797532430,
+  "ts": 1797532707,
   "macau": {
     "issue": "26/351",
     "time": "2026-12-17",
@@ -13,7 +13,7 @@
       18
     ],
     "source": "mac_lotobao",
-    "fetched": 1797532431
+    "fetched": 1797532708
   },
   "macau_is_cached": false,
   "hongkong": {
@@ -29,7 +29,7 @@
       46
     ],
     "source": "hk_on99",
-    "fetched": 1797532433
+    "fetched": 1797532708
   },
   "hongkong_is_cached": false
 }
