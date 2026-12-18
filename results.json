@@ -1,19 +1,19 @@
 {
-  "ts": 1797532707,
+  "ts": 1797613301,
   "macau": {
-    "issue": "26/351",
-    "time": "2026-12-17",
-    "special": "42",
+    "issue": "26/352",
+    "time": "2026-12-18",
+    "special": "16",
     "balls": [
-      13,
-      5,
-      7,
-      22,
-      6,
-      18
+      31,
+      2,
+      23,
+      12,
+      44,
+      17
     ],
     "source": "mac_lotobao",
-    "fetched": 1797532708
+    "fetched": 1797613301
   },
   "macau_is_cached": false,
   "hongkong": {
@@ -29,7 +29,7 @@
       46
     ],
     "source": "hk_on99",
-    "fetched": 1797532708
+    "fetched": 1797613303
   },
   "hongkong_is_cached": false
 }
